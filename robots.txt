@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pardiansyah-security.pages.dev/sitemap.xml
